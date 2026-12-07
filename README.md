@@ -2,7 +2,7 @@
 
 An end-to-end Excel data analysis and dashboarding project evaluating **2,200 patient visits** across **five hospital branches** (**Abu Dhabi, Ajman, Al Ain, Dubai, and Sharjah**) and **eight clinical departments** over a full calendar year. The workbook models relational lookup tables (`Patient_Visits`, `Departments`, `Branches`, and `VisitType`) alongside interactive slicers and visual KPIs to track patient satisfaction (PSAT), wait times, consultation times, and service-level performance.
 
-![Healthcare Patient Satisfaction Dashboard](dashboard/healthcare-patient-satisfaction-dashboard.png)
+![Healthcare_Patient_Satisfaction](Dashboard/healthcare-patient-satisfaction-dashboard.png)
 
 ## Key KPIs & Summary Metrics
 
